@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "Если вы используете эти данные или скрипты в исследованиях, публикациях или аналитических моделях, пожалуйста, укажите ссылку на источник."
+title: "Open Datasets on Russian Public Procurement (44-FZ EIS & FAS RNP, 2023–2026)"
+type: dataset
+authors:
+  - family-names: "Kremnev"
+    given-names: "Mikhail Alexandrovich"
+    orcid: "https://orcid.org/0009-0001-5687-8221"
+    affiliation: "TenderOpora (tenderopora.ru)"
+    email: "info@tenderopora.ru"
+version: "2026.12"
+date-released: "2026-12-25"
+url: "https://tenderopora.ru/issledovaniya"
+license: CC-BY-4.0
+keywords:
+  - public procurement
+  - 44-FZ
+  - EIS
+  - zakupki.gov.ru
+  - RNP
+  - FAS Russia
+  - competition
+  - госзакупки
+  - РНП
+  - ФАС России
+references:
+  - type: article
+    authors:
+      - family-names: "Kremnev"
+        given-names: "Mikhail Alexandrovich"
+        orcid: "https://orcid.org/0009-0001-5687-8221"
+    title: "Антиконкурентные условия в описании объекта закупки: практика территориальных органов ФАС России (2023—2026)"
+    journal: "Российское конкурентное право и экономика"
+    year: 2026
+    issue: "4 (48)"
+    start: 38
+    end: 49
+    issn: "2542-0259"
+    url: "https://rkpie.elpub.ru/"
+  - type: book
+    authors:
+      - family-names: "Kremnev"
+        given-names: "Mikhail Alexandrovich"
+        orcid: "https://orcid.org/0009-0001-5687-8221"
+    title: "Контрактная система: взгляд с двух сторон стола. Практика заказчика и поставщика"
+    publisher:
+      name: "Русайнс (ИГ «КНОРУС»)"
+    year: 2026
+    isbn: "978-5-466-13858-0"
+    url: "https://book.ru/book/965821"
