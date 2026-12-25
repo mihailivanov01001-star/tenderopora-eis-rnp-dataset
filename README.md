@@ -1,4 +1,6 @@
 # Открытые датасеты госзакупок РФ (44-ФЗ, ЕИС и РНП ФАС России, 2023–2026)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641222.svg)](https://doi.org/10.5281/zenodo.25641222)
 # Open Datasets on Russian Public Procurement (44-FZ EIS & FAS RNP, 2023–2026)
 
 [![Author ORCID](https://img.shields.io/badge/ORCID-0009--0001--5687--8221-A6CE39)](https://orcid.org/0009-0001-5687-8221)
