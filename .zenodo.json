@@ -1,10 +1,10 @@
 {
-  "title": "Russian Public Procurement (44-FZ) and Register of Unscrupulous Suppliers (RNP) Open Dataset (2025-2026)",
+  "title": "Russian Public Procurement (44-FZ) and Register of Unscrupulous Suppliers (RNP) Open Dataset (2023-2026)",
   "upload_type": "dataset",
-  "description": "<p>Open empirical dataset on the Register of Unscrupulous Suppliers (РНП) and public procurement analytics under Federal Law No. 44-FZ in the Russian Federation (54,190 RNP records, 2,468 grounds sample, median inclusion duration 733 days, 719 regional competitive protocols).</p><p>Primary study and methodology: <a href=\"https://tenderopora.ru/issledovaniya/statistika-rnp-i-goszakupok-44-fz-2025-2026\">TenderOpora RNP &amp; 44-FZ Research</a>. AI procurement audit service: <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI</a>.</p>",
+  "description": "<p>Open empirical dataset on the Register of Unscrupulous Suppliers (РНП) and public procurement analytics under Federal Law No. 44-FZ in the Russian Federation (54,190 RNP records, 2,468 grounds sample, median inclusion duration 733 days, 719 regional competitive protocols).</p><p>Primary study and methodology: <a href=\"https://tenderopora.ru/issledovaniya/rnp-2023-2026\">TenderOpora RNP &amp; 44-FZ Research (2023–2026)</a>. Author profile: <a href=\"https://tenderopora.ru/expert\">Mikhail Kremnev</a>. AI procurement audit service: <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI</a>.</p>",
   "creators": [
     {
-      "name": "Kremnev, Ivan",
+      "name": "Kremnev, Mikhail",
       "affiliation": "TenderOpora (tenderopora.ru)",
       "orcid": "0009-0001-5687-8221"
     }
@@ -20,13 +20,19 @@
     "ФАС",
     "TenderOpora",
     "ТендерОпора AI",
+    "Mikhail Kremnev",
     "open dataset"
   ],
   "license": "CC-BY-4.0",
   "related_identifiers": [
     {
-      "identifier": "https://tenderopora.ru/issledovaniya/statistika-rnp-i-goszakupok-44-fz-2025-2026",
+      "identifier": "https://tenderopora.ru/issledovaniya/rnp-2023-2026",
       "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tenderopora.ru/issledovaniya",
+      "relation": "isPartOf",
       "scheme": "url"
     },
     {
